@@ -1,0 +1,11 @@
+mirror False P in [86147648937686816, 86147648937687502] / 1000000000000000 leaves [18, 20, 12]
+mirror True P in [86345643036589092, 86345643036590504] / 1000000000000000 leaves [10, 14, 9]
+rejected {'flip': True} nonpositive endpoint
+rejected {'t': 90} nonpositive endpoint
+rejected {'ripple': 5} nonpositive endpoint
+rejected {'target': 87} claimed product
+direct matrix, mirror False 81 points, quadrature P 86.14764893768725
+direct matrix, mirror True 81 points, quadrature P 86.34564303658988
+Green (1.0 + 4.0j) curve 1.84472866549 weighted 2.43897340578 bound 8.33035806436
+Green (1.0 + 0.2j) curve 0.812004533722 weighted 1.24027288135 bound 1.24027288135
+Green (-2.0 + 1.0j) curve 0.617837583357 weighted 0.965380246263 bound 16.8260249576
